@@ -144,7 +144,7 @@ sibling repository:
 ```bash
 python -m pip install -e "apps/api[dev]"
 make demo
-# without make: python examples/run_demo.py
+## without make: python examples/run_demo.py
 ```
 
 `make demo` runs the deterministic command-line grounded-answer and refusal demo.
@@ -249,14 +249,14 @@ checkout is required. See [migration provenance](docs/migrations/2026-08-15-oper
 ## Verification
 
 ```bash
-# Canonical installs
+## Canonical installs
 python -m pip install -e "apps/api[dev]"
 cd apps/web && npm ci && cd ../..
 
-# Complete local gate; Playwright Chromium must already be installed
+## Complete local gate; Playwright Chromium must already be installed
 make check
 
-# Install the browser once when needed
+## Install the browser once when needed
 cd apps/web && npx playwright install chromium
 ```
 
