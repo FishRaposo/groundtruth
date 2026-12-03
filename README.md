@@ -1,5 +1,20 @@
-# GroundTruth
+# Groundtruth
 
+**A production RAG platform where every answer carries its evidence — and refuses when the evidence is not there.**
+
+A RAG demo answers questions. A RAG system has to survive a corpus it has never seen, keep hybrid retrieval honest, cite what it used, and say no when the source does not support an answer. Groundtruth is the second kind: hybrid search, citation enforcement, refusal logic and evaluation in one platform.
+
+[Source](https://github.com/FishRaposo/groundtruth)
+
+## What you get
+
+- Hybrid retrieval (lexical + dense) with reranking and per-source scoring
+- Citations tied to retrieved passages, not to the model's memory
+- Explicit refusal path when retrieval confidence is below threshold
+- Evaluation harness for retrieval and answer quality
+- Offline-capable; no hosted dependency required to run the suite
+
+---
 [![CI](https://github.com/FishRaposo/groundtruth/actions/workflows/ci.yml/badge.svg)](https://github.com/FishRaposo/groundtruth/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/python-3.11%2B-blue)](apps/api/pyproject.toml)
 
