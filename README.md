@@ -308,3 +308,6 @@ specific source-title instruction parsing defect and verifies five exposed HTTP
 regressions, full engineering gates and real production browser workflows. It
 does not change the failed69/120+62/80 result or supply new unseen acceptance.
 The owner's review instance remains unchanged.
+---
+
+Built by [Vinícius Raposo](https://fishraposo.github.io) — more work, and contact for fixed-price engagements.
